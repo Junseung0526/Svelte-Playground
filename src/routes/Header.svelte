@@ -18,13 +18,16 @@
 		</svg>
 		<ul>
 			<li aria-current={page.url.pathname === '/' ? 'page' : undefined}>
-				<a href={resolve('/')}>Home</a>
+				<a href={resolve('/')}>비교</a>
 			</li>
-			<li aria-current={page.url.pathname === '/about' ? 'page' : undefined}>
-				<a href={resolve('/about')}>About</a>
+			<li aria-current={page.url.pathname === '/counter' ? 'page' : undefined}>
+				<a href={resolve('/counter')}>카운터</a>
 			</li>
-			<li aria-current={page.url.pathname.startsWith('/sverdle') ? 'page' : undefined}>
-				<a href={resolve('/sverdle')}>Sverdle</a>
+			<li aria-current={page.url.pathname === '/form' ? 'page' : undefined}>
+				<a href={resolve('/form')}>폼</a>
+			</li>
+			<li aria-current={page.url.pathname === '/animation' ? 'page' : undefined}>
+				<a href={resolve('/animation')}>애니메이션</a>
 			</li>
 		</ul>
 		<svg viewBox="0 0 2 3" aria-hidden="true">
